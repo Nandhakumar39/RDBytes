@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Raga Designers — Web Design, Development &amp; Digital Marketing Studio, Chennai</title>
+<meta name="description" content="Raga Designers is a Chennai-based digital studio building websites, ecommerce platforms, mobile apps and SEO-driven growth for brands across India, the US, UK, UAE, Singapore and beyond. 15 years, 2,300+ projects.">
+<meta name="keywords" content="web design company chennai, website development company chennai, ecommerce development, digital marketing agency chennai, seo company chennai, raga designers">
+<meta name="author" content="Raga Designers">
+<link rel="canonical" href="https://www.ragadesigners.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Raga Designers — Web Design, Development &amp; Digital Marketing Studio">
+<meta property="og:description" content="15 years composing digital experiences for brands in Chennai and worldwide — web design, development, ecommerce, mobile apps and SEO.">
+<meta property="og:image" content="https://www.ragadesigners.com/img/logo2.png">
+<meta property="og:url" content="https://www.ragadesigners.com/">
+<meta property="og:site_name" content="Raga Designers">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Raga Designers — Web Design, Development &amp; Digital Marketing Studio">
+<meta name="twitter:description" content="15 years composing digital experiences for brands in Chennai and worldwide.">
+<meta name="twitter:image" content="https://www.ragadesigners.com/img/logo2.png">
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Raga Designers",
+  "image": "https://www.ragadesigners.com/img/logo2.png",
+  "telephone": "+91-9962856406",
+  "email": "admin@ragadesigners.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Old No:32, New No: 25/1, Ko.Su.Mani Street, Choolaimedu",
+    "addressLocality": "Chennai",
+    "addressRegion": "TN",
+    "postalCode": "600094",
+    "addressCountry": "IN"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 13.060975, "longitude": 80.215570 },
+  "url": "https://www.ragadesigners.com/",
+  "sameAs": [
+    "https://www.facebook.com/Ragadesigner/",
+    "https://twitter.com/RagaDesigners",
+    "https://www.youtube.com/user/ragadesigners"
+  ]
+}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader">
+  <div class="preloader__inner">
+    <div class="preloader__mark">RD</div>
+    <div class="preloader__bars" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="preloader__count"><span id="preloaderCount">0</span>%</div>
+  </div>
+</div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <div class="cursor__dot"></div>
+  <div class="cursor__ring"></div>
+</div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner container">
+    <a href="#top" class="navbar__logo" data-cursor="link">
+      <span class="navbar__logo-mark">Raga</span><span class="navbar__logo-sub">Designers</span>
+    </a>
+
+    <nav class="navbar__links" id="navLinks">
+      <a href="#about" data-cursor="link"><span>01</span> Studio</a>
+      <a href="#services" data-cursor="link"><span>02</span> Services</a>
+      <a href="#work" data-cursor="link"><span>03</span> Work</a>
+      <a href="#process" data-cursor="link"><span>04</span> Process</a>
+      <a href="#faq" data-cursor="link"><span>05</span> FAQ</a>
+      <a href="#contact" data-cursor="link"><span>06</span> Contact</a>
+    </nav>
+
+    <div class="navbar__actions">
+      <a href="tel:+919962856406" class="navbar__phone" data-cursor="link"><i class="fa-solid fa-phone"></i> +91 99628 56406</a>
+      <a href="#contact" class="btn btn--pill" data-cursor="link"><span>Start a project</span></a>
+      <button class="navbar__burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE DRAWER ============ -->
+<div class="drawer" id="drawer">
+  <div class="drawer__overlay" id="drawerOverlay"></div>
+  <div class="drawer__panel">
+    <div class="drawer__top">
+      <span class="navbar__logo-mark">Raga</span>
+      <button class="drawer__close" id="drawerClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="drawer__links">
+      <a href="#about">Studio</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="drawer__contact">
+      <a href="tel:+919962856406"><i class="fa-solid fa-phone"></i> +91 99628 56406</a>
+      <a href="mailto:admin@ragadesigners.com"><i class="fa-solid fa-envelope"></i> admin@ragadesigners.com</a>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__noise" aria-hidden="true"></div>
+    <div class="hero__bg-gradient" aria-hidden="true"></div>
+
+    <div class="container hero__container">
+      <div class="hero__eyebrow reveal-up">
+        <span class="dot"></span> Web Design &amp; Digital Marketing Studio — Chennai, India
+      </div>
+
+      <h1 class="hero__title">
+        <span class="split-line">We compose</span>
+        <span class="split-line hero__title--italic">digital <em>ragas</em></span>
+        <span class="split-line">for ambitious brands.</span>
+      </h1>
+
+      <p class="hero__desc reveal-up">
+        Fifteen years designing and building websites, commerce platforms, mobile apps
+        and search-driven growth — for founders in Chennai and clients across the US, UK, UAE, Singapore and beyond.
+      </p>
+
+      <div class="hero__cta reveal-up">
+        <a href="#contact" class="btn btn--primary btn--magnetic" data-cursor="link"><span>Start your project</span> <i class="fa-solid fa-arrow-up-right"></i></a>
+        <a href="#work" class="btn btn--ghost" data-cursor="link"><span>See our work</span></a>
+      </div>
+    </div>
+
+    <!-- equalizer / raga waveform signature -->
+    <div class="hero__wave" id="heroWave" aria-hidden="true">
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none" id="heroWaveSvg"></svg>
+    </div>
+
+    <div class="hero__stats container">
+      <div class="hero__stat">
+        <span class="counter" data-count="15">0</span><span class="hero__stat-suffix">+</span>
+        <p>Years composing digital work</p>
+      </div>
+      <div class="hero__stat">
+        <span class="counter" data-count="2300">0</span><span class="hero__stat-suffix">+</span>
+        <p>Projects delivered</p>
+      </div>
+      <div class="hero__stat">
+        <span class="counter" data-count="2200">0</span><span class="hero__stat-suffix">+</span>
+        <p>Happy clients</p>
+      </div>
+      <div class="hero__stat">
+        <span class="counter" data-count="2500">0</span><span class="hero__stat-suffix">+</span>
+        <p>Domains registered</p>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll-cue" data-cursor="link" aria-label="Scroll down">
+      <span></span> Scroll
+    </a>
+  </section>
+
+  <!-- Marquee strip -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Web Design</span><i class="fa-solid fa-asterisk"></i>
+      <span>Website Development</span><i class="fa-solid fa-asterisk"></i>
+      <span>Ecommerce</span><i class="fa-solid fa-asterisk"></i>
+      <span>Digital Marketing</span><i class="fa-solid fa-asterisk"></i>
+      <span>SEO</span><i class="fa-solid fa-asterisk"></i>
+      <span>Mobile Apps</span><i class="fa-solid fa-asterisk"></i>
+      <span>Branding</span><i class="fa-solid fa-asterisk"></i>
+      <span>Web Design</span><i class="fa-solid fa-asterisk"></i>
+      <span>Website Development</span><i class="fa-solid fa-asterisk"></i>
+      <span>Ecommerce</span><i class="fa-solid fa-asterisk"></i>
+      <span>Digital Marketing</span><i class="fa-solid fa-asterisk"></i>
+      <span>SEO</span><i class="fa-solid fa-asterisk"></i>
+      <span>Mobile Apps</span><i class="fa-solid fa-asterisk"></i>
+      <span>Branding</span><i class="fa-solid fa-asterisk"></i>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow reveal-up">— Studio</span>
+        <h2 class="section-title reveal-up" data-split>Build your dream with us.</h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__copy reveal-up">
+          <p class="about__lead">
+            Raga Designers is a Chennai-based web design and development studio that entered the global
+            market twelve years ago to serve clients across Chennai, Bangalore, Mumbai, Hyderabad, Delhi
+            and Kolkata — and internationally across the USA, UK, Malaysia, Singapore, Sri Lanka, the UAE
+            and Australia.
+          </p>
+          <p>
+            We provide web designing, website development, ecommerce development, digital marketing and
+            SEO out of Choolaimedu, Chennai — a time-bound, cost-effective, value-added approach to
+            technology that requires real domain expertise. Our team plans, designs and ships, keeping
+            speed, usability and the loading time your users feel in their hands front and centre.
+          </p>
+          <div class="about__quote">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>Websites promote you 24/7. No employee will do that.</p>
+            <span>— Paul Cookson</span>
+          </div>
+        </div>
+
+        <div class="about__panel">
+          <div class="about__timeline">
+            <div class="about__year">
+              <span class="counter" data-count="15">0</span>
+              <p>Years of experience serving clients across six Indian metros and eight countries.</p>
+            </div>
+          </div>
+          <ul class="about__points">
+            <li><i class="fa-solid fa-check"></i> Top-rated, low-priced website design &amp; development team in Chennai</li>
+            <li><i class="fa-solid fa-check"></i> In-house creative, development, and SEO specialists under one roof</li>
+            <li><i class="fa-solid fa-check"></i> Google, Meta, Zoho, Razorpay &amp; ICANN partner network</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow reveal-up">— What we do</span>
+        <h2 class="section-title reveal-up" data-split>Six disciplines, one studio.</h2>
+        <p class="section-desc reveal-up">Everything a growing brand needs to look right and get found — designed and built in-house.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <article class="service-card" data-tilt>
+          <div class="service-card__index">01</div>
+          <div class="service-card__icon"><i class="fa-solid fa-palette"></i></div>
+          <h3>Graphic Design</h3>
+          <p>Logos, brochures, business cards, packaging and corporate stationery — captivating marketing material built to make a crowd stop scrolling.</p>
+          <a href="http://www.ragadesigners.com/creative-logo-designing.php" class="service-card__link" data-cursor="link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card" data-tilt>
+          <div class="service-card__index">02</div>
+          <div class="service-card__icon"><i class="fa-solid fa-window-maximize"></i></div>
+          <h3>Website Design</h3>
+          <p>Custom, CMS and corporate websites with trending UI/UX, revamped cost-efficiently for businesses that refuse to look generic.</p>
+          <a href="http://www.ragadesigners.com/responsive-website-redesigning.php" class="service-card__link" data-cursor="link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card" data-tilt>
+          <div class="service-card__index">03</div>
+          <div class="service-card__icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Website Development</h3>
+          <p>Portals, ERP solutions, open-source frameworks and real-time web applications built by developers fluent in the latest stacks.</p>
+          <a href="http://www.ragadesigners.com/website-development.php" class="service-card__link" data-cursor="link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card" data-tilt>
+          <div class="service-card__index">04</div>
+          <div class="service-card__icon"><i class="fa-solid fa-cart-shopping"></i></div>
+          <h3>Ecommerce Development</h3>
+          <p>Custom and framework-based storefronts with payment &amp; SMS gateway integration, so your products reach a wider audience faster.</p>
+          <a href="http://www.ragadesigners.com/ecommerce-website-development.php" class="service-card__link" data-cursor="link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card" data-tilt>
+          <div class="service-card__index">05</div>
+          <div class="service-card__icon"><i class="fa-solid fa-chart-line"></i></div>
+          <h3>Digital Marketing &amp; SEO</h3>
+          <p>SEO, SEM, SMO, SMM, email &amp; affiliate marketing — keywords used to the fullest so your site ranks where buyers are looking.</p>
+          <a href="http://www.ragadesigners.com/digital-marketing-services.php" class="service-card__link" data-cursor="link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card" data-tilt>
+          <div class="service-card__index">06</div>
+          <div class="service-card__icon"><i class="fa-solid fa-mobile-screen"></i></div>
+          <h3>Mobile App Development</h3>
+          <p>Android, iOS and hybrid apps built responsive and user-friendly, so clients can reach your business from anywhere.</p>
+          <a href="http://www.ragadesigners.com/android-application-development.php" class="service-card__link" data-cursor="link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US ============ -->
+  <section class="why" id="why">
+    <div class="container">
+      <div class="why__grid">
+        <div class="section-head why__head">
+          <span class="section-eyebrow reveal-up">— Why Raga Designers</span>
+          <h2 class="section-title reveal-up" data-split>A decade-plus track record, still hands-on.</h2>
+          <p class="section-desc reveal-up">A Chennai-based agency with the most trusted web design professionals in the city — we lay the foundation for the future of your business.</p>
+        </div>
+
+        <div class="why__stats">
+          <div class="why__stat reveal-up">
+            <span class="counter" data-count="2500">0</span>
+            <p>Domains Registered</p>
+          </div>
+          <div class="why__stat reveal-up">
+            <span class="counter" data-count="2200">0</span>
+            <p>Happy Clients</p>
+          </div>
+          <div class="why__stat reveal-up">
+            <span class="counter" data-count="2300">0</span>
+            <p>Projects Delivered</p>
+          </div>
+          <div class="why__stat reveal-up">
+            <span class="counter" data-count="78815">0</span>
+            <p>Cups of Tea</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="partners">
+        <p class="partners__label">Our Trusted Partners</p>
+        <div class="marquee marquee--light" aria-hidden="true">
+          <div class="marquee__track marquee__track--logos">
+            <span><i class="fa-brands fa-google"></i> Google</span>
+            <span><i class="fa-brands fa-google"></i> Zoho</span>
+            <span><i class="fa-solid fa-comments"></i> AiSensy</span>
+            <span><i class="fa-brands fa-meta"></i> Meta</span>
+            <span><i class="fa-solid fa-globe"></i> ICANN</span>
+            <span><i class="fa-solid fa-indian-rupee-sign"></i> Razorpay</span>
+            <span><i class="fa-solid fa-r"></i> Rediff</span>
+            <span><i class="fa-brands fa-google"></i> Google</span>
+            <span><i class="fa-brands fa-google"></i> Zoho</span>
+            <span><i class="fa-solid fa-comments"></i> AiSensy</span>
+            <span><i class="fa-brands fa-meta"></i> Meta</span>
+            <span><i class="fa-solid fa-globe"></i> ICANN</span>
+            <span><i class="fa-solid fa-indian-rupee-sign"></i> Razorpay</span>
+            <span><i class="fa-solid fa-r"></i> Rediff</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow reveal-up">— How we work</span>
+        <h2 class="section-title reveal-up" data-split>Four movements, one composition.</h2>
+        <p class="section-desc reveal-up">We're a success diary for a reason: an efficient team with brilliant ideas is our open secret.</p>
+      </div>
+
+      <div class="process__timeline">
+        <div class="process__line" aria-hidden="true"><span class="process__line-fill"></span></div>
+
+        <div class="process__step reveal-up">
+          <div class="process__num">01</div>
+          <h3>Strategy &amp; Planning</h3>
+          <p>Well begun is half done. We build a perfect strategic plan, with clients majorly involved in the planning process from day one.</p>
+        </div>
+
+        <div class="process__step reveal-up">
+          <div class="process__num">02</div>
+          <h3>Roles &amp; Responsibility</h3>
+          <p>We're known not by recollection of past experience, but by the responsibility we hold for the work still ahead.</p>
+        </div>
+
+        <div class="process__step reveal-up">
+          <div class="process__num">03</div>
+          <h3>Testing &amp; Delivery</h3>
+          <p>Our dedicated testing team makes sure everything is right before the project is ever handed to the client.</p>
+        </div>
+
+        <div class="process__step reveal-up">
+          <div class="process__num">04</div>
+          <h3>Promotion</h3>
+          <p>Promotion and branding done right — reaching the right audience, at the right time, with the right deal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section class="portfolio" id="work">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow reveal-up">— Selected work</span>
+        <h2 class="section-title reveal-up" data-split>A sneak peek at our latest work.</h2>
+        <p class="section-desc reveal-up">Whatever your business is, there's a good chance we've already built for someone like you.</p>
+      </div>
+
+      <div class="portfolio__filters reveal-up" id="portfolioFilters">
+        <button class="filter-btn is-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="website">Website</button>
+        <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+        <button class="filter-btn" data-filter="app">Mobile Apps</button>
+      </div>
+
+      <div class="portfolio__grid" id="portfolioGrid">
+
+        <article class="portfolio-item" data-cat="website">
+          <div class="portfolio-item__media" style="--c1:#E8A33D;--c2:#1F6F6B;">
+            <span class="portfolio-item__initial">LC</span>
+          </div>
+          <div class="portfolio-item__info">
+            <h3>Luminous Chennai</h3>
+            <p>Website Development</p>
+          </div>
+          <a href="https://luminouschennai.com/" target="_blank" rel="noopener" class="portfolio-item__go" data-cursor="link" aria-label="Visit Luminous Chennai"><i class="fa-solid fa-arrow-up-right"></i></a>
+        </article>
+
+        <article class="portfolio-item" data-cat="website">
+          <div class="portfolio-item__media" style="--c1:#1F6F6B;--c2:#E8A33D;">
+            <span class="portfolio-item__initial">NI</span>
+          </div>
+          <div class="portfolio-item__info">
+            <h3>Numen IT Corp</h3>
+            <p>Website Development</p>
+          </div>
+          <a href="https://numenitcorp.com/" target="_blank" rel="noopener" class="portfolio-item__go" data-cursor="link" aria-label="Visit Numen IT Corp"><i class="fa-solid fa-arrow-up-right"></i></a>
+        </article>
+
+        <article class="portfolio-item" data-cat="ecommerce">
+          <div class="portfolio-item__media" style="--c1:#8B5CF6;--c2:#E8A33D;">
+            <span class="portfolio-item__initial">TP</span>
+          </div>
+          <div class="portfolio-item__info">
+            <h3>Truwell Pipes</h3>
+            <p>Website Development</p>
+          </div>
+          <a href="https://truwellpipes.com/" target="_blank" rel="noopener" class="portfolio-item__go" data-cursor="link" aria-label="Visit Truwell Pipes"><i class="fa-solid fa-arrow-up-right"></i></a>
+        </article>
+
+        <article class="portfolio-item" data-cat="website">
+          <div class="portfolio-item__media" style="--c1:#E8A33D;--c2:#8B5CF6;">
+            <span class="portfolio-item__initial">ME</span>
+          </div>
+          <div class="portfolio-item__info">
+            <h3>Meikkan Enterprises</h3>
+            <p>Website Development</p>
+          </div>
+          <a href="https://meikkanenterprises.com/" target="_blank" rel="noopener" class="portfolio-item__go" data-cursor="link" aria-label="Visit Meikkan Enterprises"><i class="fa-solid fa-arrow-up-right"></i></a>
+        </article>
+
+        <article class="portfolio-item" data-cat="website">
+          <div class="portfolio-item__media" style="--c1:#1F6F6B;--c2:#8B5CF6;">
+            <span class="portfolio-item__initial">DC</span>
+          </div>
+          <div class="portfolio-item__info">
+            <h3>Dinacolorlab</h3>
+            <p>Web Design, Development &amp; SEO</p>
+          </div>
+          <a href="http://www.dinacolorlab.com" target="_blank" rel="noopener" class="portfolio-item__go" data-cursor="link" aria-label="Visit Dinacolorlab"><i class="fa-solid fa-arrow-up-right"></i></a>
+        </article>
+
+        <article class="portfolio-item" data-cat="ecommerce">
+          <div class="portfolio-item__media" style="--c1:#E8A33D;--c2:#1F6F6B;">
+            <span class="portfolio-item__initial">CS</span>
+          </div>
+          <div class="portfolio-item__info">
+            <h3>Citysmartshop</h3>
+            <p>Web Design, Development &amp; SEO</p>
+          </div>
+          <a href="http://www.citysmartshop.com" target="_blank" rel="noopener" class="portfolio-item__go" data-cursor="link" aria-label="Visit Citysmartshop"><i class="fa-solid fa-arrow-up-right"></i></a>
+        </article>
+
+        <article class="portfolio-item" data-cat="ecommerce">
+          <div class="portfolio-item__media" style="--c1:#8B5CF6;--c2:#1F6F6B;">
+            <span class="portfolio-item__initial">WV</span>
+          </div>
+          <div class="portfolio-item__info">
+            <h3>Wallpapertovinyl</h3>
+            <p>Web Design, Development &amp; SEO</p>
+          </div>
+          <a href="http://www.wallpapertovinyl.com/" target="_blank" rel="noopener" class="portfolio-item__go" data-cursor="link" aria-label="Visit Wallpapertovinyl"><i class="fa-solid fa-arrow-up-right"></i></a>
+        </article>
+
+        <article class="portfolio-item" data-cat="app">
+          <div class="portfolio-item__media" style="--c1:#E8A33D;--c2:#8B5CF6;">
+            <span class="portfolio-item__initial">RM</span>
+          </div>
+          <div class="portfolio-item__info">
+            <h3>RMSA</h3>
+            <p>Mobile Application</p>
+          </div>
+          <span class="portfolio-item__go portfolio-item__go--static" aria-hidden="true"><i class="fa-solid fa-mobile-screen"></i></span>
+        </article>
+
+        <article class="portfolio-item" data-cat="app">
+          <div class="portfolio-item__media" style="--c1:#1F6F6B;--c2:#E8A33D;">
+            <span class="portfolio-item__initial">CT</span>
+          </div>
+          <div class="portfolio-item__info">
+            <h3>Cute Tailoring</h3>
+            <p>Mobile Application</p>
+          </div>
+          <span class="portfolio-item__go portfolio-item__go--static" aria-hidden="true"><i class="fa-solid fa-mobile-screen"></i></span>
+        </article>
+
+      </div>
+
+      <div class="portfolio__more reveal-up">
+        <a href="http://www.ragadesigners.com/web.php" class="btn btn--ghost" data-cursor="link"><span>View all our work</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow reveal-up">— Client words</span>
+        <h2 class="section-title reveal-up" data-split>Here's what our clients say.</h2>
+      </div>
+    </div>
+
+    <div class="swiper testimonial-swiper">
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>“Website looks good and satisfies more than our expectations. Really trust worthy... Thanks, Raga Designers who introduced this most valuable designer to us.”</p>
+            <div class="testimonial-card__author"><span>Changing Careers</span></div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>“Work quality and responsiveness very good. Thank you Raga Designers and Team.”</p>
+            <div class="testimonial-card__author"><span>Heaven Makers Construction</span></div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>“They have one of the best designer teams. Very understanding, approachable, dedicated and honest members. Value for money.”</p>
+            <div class="testimonial-card__author"><span>Sree Bhagavathy Logistics</span></div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>“The lifestyle product photography shoot for my products was done at the Raga Designers studio — the rent was less compared to other rental studios in Chennai, and the space was spacious even for a model shoot.”</p>
+            <div class="testimonial-card__author"><span>Shammy</span></div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>“Thank you Mr. Karthick and the Raga team for all your support, guidance and help in creating and launching our website, Aura Global India.”</p>
+            <div class="testimonial-card__author"><span>Jagadish K K — Aura Global India</span></div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>“We are very pleased with Raga Designers' level of commitment, dedication and turnaround times on our projects. Their development team is very keen on change requests and communication.”</p>
+            <div class="testimonial-card__author"><span>Prem Kumar</span></div>
+          </div>
+        </div>
+
+      </div>
+      <div class="testimonial-swiper__nav">
+        <button class="testimonial-swiper__prev" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left"></i></button>
+        <div class="swiper-pagination"></div>
+        <button class="testimonial-swiper__next" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="faq__grid">
+        <div class="section-head faq__head">
+          <span class="section-eyebrow reveal-up">— FAQ</span>
+          <h2 class="section-title reveal-up" data-split>Questions, answered.</h2>
+          <p class="section-desc reveal-up">Can't find what you're looking for? Reach out and our team will answer directly.</p>
+          <a href="#contact" class="btn btn--ghost reveal-up" data-cursor="link"><span>Ask us anything</span></a>
+        </div>
+
+        <div class="faq__list">
+          <div class="faq-item">
+            <button class="faq-item__q">
+              <span>How long does a typical website project take?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-item__a">
+              <p>Depending on scope, a business website is typically planned, designed, developed and tested within a few weeks, with clients involved at every stage of the strategy and review process.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__q">
+              <span>Do you offer ongoing maintenance after launch?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-item__a">
+              <p>Yes. We offer website and ecommerce updates &amp; maintenance plans, along with domain, hosting, business email and SSL certificate services, so your site keeps running smoothly after we ship it.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__q">
+              <span>Can you help us rank higher in search results?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-item__a">
+              <p>Our SEO and digital marketing team works across SEO, SEM, SMO, SMM and email/affiliate marketing to make sure your keywords and content are optimized against current search engine criteria.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__q">
+              <span>Do you work with clients outside Chennai?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-item__a">
+              <p>Yes — alongside Chennai, Bangalore, Mumbai, Hyderabad, Delhi and Kolkata, we've delivered projects for clients across the USA, UK, Malaysia, Singapore, Sri Lanka, the UAE and Australia.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__q">
+              <span>What platforms do you build ecommerce stores on?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-item__a">
+              <p>We build fully customized ecommerce sites as well as framework-based stores, complete with payment gateway and SMS gateway integrations tailored to your catalogue and checkout flow.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow reveal-up">— Get in touch</span>
+        <h2 class="section-title reveal-up" data-split>Let's compose something together.</h2>
+        <p class="section-desc reveal-up">Do you want to dominate your industry online and stay ahead of your competitors?</p>
+      </div>
+
+      <div class="contact__grid">
+
+        <div class="contact__info reveal-up">
+          <div class="contact__card">
+            <i class="fa-solid fa-headset"></i>
+            <div>
+              <h4>Sales Support</h4>
+              <a href="tel:+919962856406">+91 99628 56406</a>
+              <a href="mailto:sales@ragadesigners.com">sales@ragadesigners.com</a>
+            </div>
+          </div>
+          <div class="contact__card">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <div>
+              <h4>Technical Support</h4>
+              <a href="tel:+919962764888">+91 99627 64888</a>
+              <a href="mailto:shreeragadesigners@gmail.com">shreeragadesigners@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact__card">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h4>Studio Address</h4>
+              <p>Old No:32, New No: 25/1, Ko.Su.Mani Street, Choolaimedu, Chennai – 600 094, Tamil Nadu, India<br><span class="contact__landmark">Landmark: Behind MMDA Bus Depot</span></p>
+            </div>
+          </div>
+          <div class="contact__socials">
+            <a href="https://www.facebook.com/Ragadesigner/" target="_blank" rel="noopener" aria-label="Facebook" data-cursor="link"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://twitter.com/RagaDesigners" target="_blank" rel="noopener" aria-label="Twitter" data-cursor="link"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.youtube.com/user/ragadesigners" target="_blank" rel="noopener" aria-label="YouTube" data-cursor="link"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://api.whatsapp.com/send?phone=919962856406" target="_blank" rel="noopener" aria-label="WhatsApp" data-cursor="link"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <form class="contact__form reveal-up" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="fName">Name</label>
+              <input type="text" id="fName" name="name" placeholder="Your full name" required>
+              <span class="form-field__err">Please enter your name</span>
+            </div>
+            <div class="form-field">
+              <label for="fEmail">Email</label>
+              <input type="email" id="fEmail" name="email" placeholder="you@company.com" required>
+              <span class="form-field__err">Please enter a valid email</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="fPhone">Phone</label>
+              <input type="tel" id="fPhone" name="phone" placeholder="+91 00000 00000" required>
+              <span class="form-field__err">Please enter a valid phone number</span>
+            </div>
+            <div class="form-field">
+              <label for="fSubject">Subject</label>
+              <select id="fSubject" name="subject" required>
+                <option value="" disabled selected>Select a service</option>
+                <option>Website Services</option>
+                <option>Portal Development</option>
+                <option>Domain Services</option>
+                <option>E-Commerce</option>
+                <option>Internet Marketing</option>
+                <option>Mobile App</option>
+                <option>Print Services</option>
+                <option>Media Services</option>
+              </select>
+              <span class="form-field__err">Please choose a subject</span>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="fMessage">Message</label>
+            <textarea id="fMessage" name="message" rows="4" placeholder="Tell us about your project" required></textarea>
+            <span class="form-field__err">Please tell us a little about your project</span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" data-cursor="link">
+            <span>Send message</span> <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <p class="form-success" id="formSuccess"><i class="fa-solid fa-circle-check"></i> Thanks — your message has been noted. Our team will get back to you shortly.</p>
+        </form>
+      </div>
+
+      <div class="contact__map reveal-up">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.600005788589!2d80.21330811437636!3d13.06111359079723!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52669d53664bd7%3A0xd45f141cf9622e84!2sRaga+Designers!5e0!3m2!1sen!2sin!4v1515396450154"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Raga Designers location map"
+          aria-label="Map showing Raga Designers location in Choolaimedu, Chennai">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="navbar__logo-mark">Raga</span><span class="navbar__logo-sub">Designers</span>
+        <p>A Chennai-based digital studio composing websites, commerce and growth for brands since 2012.</p>
+      </div>
+
+      <form class="footer__newsletter" id="newsletterForm">
+        <label for="newsletterEmail">Subscribe for studio updates</label>
+        <div class="footer__newsletter-row">
+          <input type="email" id="newsletterEmail" placeholder="you@company.com" required>
+          <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <p class="footer__newsletter-msg" id="newsletterMsg">Subscribed — welcome aboard.</p>
+      </form>
+    </div>
+
+    <div class="footer__grid">
+      <div class="footer__col">
+        <h5>Raga Designers</h5>
+        <a href="http://www.ragadesigners.com/company.php">About us</a>
+        <a href="http://www.ragadesigners.com/getintouch.php">Get a quote</a>
+        <a href="#work">Portfolio</a>
+        <a href="http://www.ragadesigners.com/termsandconditions.php">Terms &amp; conditions</a>
+      </div>
+      <div class="footer__col">
+        <h5>Company</h5>
+        <a href="http://www.ragadesigners.com/lifeatrd.php">Life at RD</a>
+        <a href="http://www.ragadesigners.com/partner-with-us.php">Join hands</a>
+        <a href="http://www.ragadesigners.com/knowledge-base.php">Knowledge base</a>
+        <a href="http://www.ragadesigners.com/feedback.php">Feedback</a>
+      </div>
+      <div class="footer__col">
+        <h5>Services</h5>
+        <a href="http://www.ragadesigners.com/creative-logo-designing.php">Logo designing</a>
+        <a href="http://www.ragadesigners.com/responsive-website-redesigning.php">Website designing</a>
+        <a href="http://order.ragadesigners.com/">Domain services</a>
+        <a href="http://www.ragadesigners.com/seo-search-engine-optimization.php">SEO</a>
+      </div>
+      <div class="footer__col">
+        <h5>Contact</h5>
+        <a href="tel:+919962856406">+91 99628 56406</a>
+        <a href="mailto:admin@ragadesigners.com">admin@ragadesigners.com</a>
+        <span>Choolaimedu, Chennai – 600094</span>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span id="year"></span> Raga Designers. All rights reserved.</p>
+      <div class="footer__socials">
+        <a href="https://www.facebook.com/Ragadesigner/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://twitter.com/RagaDesigners" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.youtube.com/user/ragadesigners" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- ============ VENDOR SCRIPTS ============ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/split-type"></script>
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- ============ APP SCRIPTS ============ -->
+<script src="assets/js/utils.js"></script>
+<script src="assets/js/loader.js"></script>
+<script src="assets/js/cursor.js"></script>
+<script src="assets/js/scroll.js"></script>
+<script src="assets/js/navbar.js"></script>
+<script src="assets/js/counters.js"></script>
+<script src="assets/js/portfolio.js"></script>
+<script src="assets/js/slider.js"></script>
+<script src="assets/js/contact.js"></script>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

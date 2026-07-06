@@ -1,0 +1,44 @@
+/* ========================================================================
+   UTILITIES
+   ======================================================================== */
+.btn{
+  display:inline-flex; align-items:center; gap:10px;
+  font-family:var(--font-mono); font-size:.85rem; letter-spacing:.02em;
+  padding:15px 26px; border-radius:var(--radius-pill);
+  transition:transform var(--dur-fast) var(--ease-out), background var(--dur-fast), color var(--dur-fast);
+  white-space:nowrap;
+}
+.btn--primary{ background:var(--color-gold); color:var(--color-bg); }
+.btn--primary:hover{ background:var(--color-text); transform:translateY(-2px); }
+.btn--ghost{ border:1px solid var(--color-line-strong); color:var(--color-text); }
+.btn--ghost:hover{ border-color:var(--color-gold); color:var(--color-gold); }
+.btn--pill{ background:var(--color-surface); border:1px solid var(--color-line-strong); color:var(--color-text); padding:11px 20px; font-size:.8rem; }
+.btn--pill:hover{ border-color:var(--color-gold); color:var(--color-gold); }
+.btn--full{ width:100%; justify-content:center; }
+.btn--magnetic{ position:relative; }
+
+.dot{ width:7px; height:7px; border-radius:50%; background:var(--color-gold); display:inline-block; box-shadow:0 0 0 4px rgba(232,163,61,.18); }
+
+/* Marquee */
+.marquee{ overflow:hidden; border-top:1px solid var(--color-line); border-bottom:1px solid var(--color-line); padding:20px 0; }
+.marquee--light{ border:0; padding:0; }
+.marquee__track{
+  display:flex; gap:32px; align-items:center; white-space:nowrap; width:max-content;
+  font-family:var(--font-display); font-style:italic; font-size:1.3rem; color:var(--color-text-mute);
+  animation:marquee 32s linear infinite;
+}
+.marquee__track i{ font-size:.6rem; color:var(--color-gold); }
+.marquee__track--logos{ font-family:var(--font-mono); font-style:normal; font-size:1rem; gap:56px; animation-duration:26s; }
+.marquee__track--logos span{ display:flex; align-items:center; gap:10px; color:var(--color-text-dim); }
+.marquee__track--logos i{ font-size:1.1rem; color:var(--color-text-dim); }
+
+@keyframes marquee{
+  from{ transform:translateX(0); }
+  to{ transform:translateX(-50%); }
+}
+
+/* text reveal helpers (JS toggles .is-inview) */
+.reveal-up{ opacity:0; transform:translateY(28px); }
+.reveal-up.is-inview{ opacity:1; transform:translateY(0); transition:opacity .8s var(--ease-out), transform .8s var(--ease-out); }
+
+.year-fill{ display:inline; }

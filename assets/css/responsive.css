@@ -1,0 +1,57 @@
+/* ========================================================================
+   RESPONSIVE
+   ======================================================================== */
+
+/* ---- Laptop (≤1200px) ---- */
+@media (max-width:1200px){
+  .services__grid{ grid-template-columns:repeat(2,1fr); }
+  .portfolio__grid{ grid-template-columns:repeat(3,1fr); }
+}
+
+/* ---- Tablet (≤1024px) ---- */
+@media (max-width:1024px){
+  .navbar__links{ display:none; }
+  .navbar__phone{ display:none; }
+  .navbar__burger{ display:flex; }
+
+  .about__grid,
+  .why__grid,
+  .faq__grid,
+  .contact__grid{ grid-template-columns:1fr; }
+
+  .why__stats{ grid-template-columns:repeat(2,1fr); }
+  .process__timeline{ grid-template-columns:repeat(2,1fr); row-gap:44px; }
+  .process__line{ display:none; }
+  .hero__stats{ grid-template-columns:repeat(2,1fr); row-gap:28px; }
+  .footer__grid{ grid-template-columns:repeat(2,1fr); }
+}
+
+/* ---- Mobile (≤768px) ---- */
+@media (max-width:768px){
+  main > section{ padding-top:64px; padding-bottom:64px; }
+
+  .services__grid{ grid-template-columns:1fr; }
+  .portfolio__grid{ grid-template-columns:repeat(2,1fr); }
+
+  .hero{ padding-top:120px; }
+  .hero__cta{ flex-direction:column; align-items:stretch; }
+  .hero__cta .btn{ justify-content:center; }
+  .hero__scroll-cue{ display:none; }
+
+  .form-row{ grid-template-columns:1fr; }
+
+  .footer__top{ flex-direction:column; }
+  .footer__grid{ grid-template-columns:1fr 1fr; gap:28px; }
+
+  .back-to-top{ right:16px; bottom:16px; width:42px; height:42px; }
+}
+
+/* ---- Large mobile / small phones (≤480px) ---- */
+@media (max-width:480px){
+  :root{ --container-pad:18px; }
+  .portfolio__grid{ grid-template-columns:1fr; }
+  .why__stats{ grid-template-columns:1fr 1fr; }
+  .hero__stats{ grid-template-columns:1fr 1fr; }
+  .footer__grid{ grid-template-columns:1fr; }
+  .testimonial-swiper{ padding-left:20px; padding-right:20px; }
+}

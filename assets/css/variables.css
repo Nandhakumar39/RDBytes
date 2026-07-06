@@ -1,0 +1,73 @@
+/* ==========================================================================
+   DESIGN TOKENS — Raga Designers
+   Palette: ink + marigold + peacock teal (South Indian creative-studio
+   identity, tied to the studio's own name — "raga" = a mode/pattern in
+   Indian classical music). Avoids generic cream/terracotta and
+   near-black/neon defaults.
+   ========================================================================== */
+:root{
+  /* ---- Color: base ---- */
+  --color-bg:            #0B0D12;   /* ink */
+  --color-bg-alt:        #101319;   /* ink, one step up */
+  --color-surface:       #15181F;   /* card surface */
+  --color-surface-2:     #1B1F29;   /* raised surface */
+  --color-line:          rgba(237,238,242,0.09);
+  --color-line-strong:   rgba(237,238,242,0.16);
+
+  /* ---- Color: text ---- */
+  --color-text:          #EDEEF2;
+  --color-text-dim:      #A8ADBD;
+  --color-text-mute:     #6B7080;
+
+  /* ---- Color: accents ---- */
+  --color-gold:          #E8A33D;   /* marigold */
+  --color-gold-dim:      #B87F2C;
+  --color-teal:          #1F6F6B;   /* peacock */
+  --color-teal-bright:   #2E9A93;
+  --color-violet:        #8B5CF6;   /* rare third accent, sparing use */
+
+  --gradient-signature:  linear-gradient(115deg, var(--color-gold) 0%, var(--color-teal-bright) 100%);
+  --gradient-radial:     radial-gradient(circle at 30% 20%, rgba(232,163,61,0.16), transparent 55%),
+                         radial-gradient(circle at 80% 70%, rgba(46,154,147,0.14), transparent 55%);
+
+  /* ---- Typography ---- */
+  --font-display: 'Fraunces', ui-serif, Georgia, serif;
+  --font-body:    'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, monospace;
+
+  --fs-hero:      clamp(2.6rem, 7.2vw, 6.6rem);
+  --fs-h1:        clamp(2.2rem, 4.6vw, 3.6rem);
+  --fs-h2:        clamp(1.7rem, 3.2vw, 2.6rem);
+  --fs-h3:        clamp(1.2rem, 1.6vw, 1.5rem);
+  --fs-body-lg:   clamp(1.05rem, 1.4vw, 1.25rem);
+  --fs-body:      1rem;
+  --fs-small:     0.875rem;
+  --fs-eyebrow:   0.8rem;
+
+  /* ---- Layout ---- */
+  --container-w: 1280px;
+  --container-pad: clamp(20px, 5vw, 64px);
+  --section-pad: clamp(72px, 10vw, 160px);
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(.16,1,.3,1);
+  --ease-in-out: cubic-bezier(.65,0,.35,1);
+  --dur-fast: .3s;
+  --dur-med: .6s;
+  --dur-slow: 1s;
+
+  /* ---- Shadow ---- */
+  --shadow-soft: 0 20px 60px -20px rgba(0,0,0,0.55);
+  --shadow-glow-gold: 0 0 0 1px rgba(232,163,61,.25), 0 20px 50px -12px rgba(232,163,61,.25);
+  --shadow-glow-teal: 0 0 0 1px rgba(46,154,147,.25), 0 20px 50px -12px rgba(46,154,147,.22);
+
+  /* ---- Z-index ---- */
+  --z-cursor: 9999;
+  --z-preloader: 9998;
+  --z-drawer: 9500;
+  --z-navbar: 900;
+}

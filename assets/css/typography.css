@@ -1,0 +1,59 @@
+/* ========================================================================
+   TYPOGRAPHY
+   ======================================================================== */
+body{
+  font-family:var(--font-body);
+  font-size:var(--fs-body);
+  color:var(--color-text);
+  background:var(--color-bg);
+  font-weight:400;
+}
+
+h1,h2,h3,h4,h5{
+  font-family:var(--font-display);
+  font-weight:500;
+  line-height:1.08;
+  letter-spacing:-0.01em;
+  color:var(--color-text);
+}
+
+p{ color:var(--color-text-dim); }
+
+.section-title{
+  font-size:var(--fs-h1);
+  font-style:italic;
+  font-weight:400;
+  max-width:16ch;
+}
+
+.section-desc{
+  font-size:var(--fs-body-lg);
+  max-width:46ch;
+  margin-top:18px;
+}
+
+.section-eyebrow{
+  display:inline-block;
+  font-family:var(--font-mono);
+  font-size:var(--fs-eyebrow);
+  letter-spacing:0.06em;
+  text-transform:uppercase;
+  color:var(--color-gold);
+  margin-bottom:18px;
+}
+
+.section-head{ margin-bottom:clamp(40px,6vw,72px); }
+
+em{ font-style:italic; color:var(--color-gold); }
+
+/* Hero title */
+.hero__title{
+  font-size:var(--fs-hero);
+  font-weight:400;
+  color:var(--color-text);
+}
+.hero__title--italic{ font-style:italic; }
+.hero__title .split-line{ display:block; overflow:hidden; }
+
+/* split-type helper classes populated by JS */
+.word,.char{ display:inline-block; will-change:transform; }
